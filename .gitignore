@@ -1,0 +1,31 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+
+# Java
+*.class
+out/
+
+# Log
+*.log
+
+# Package
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Crash Log
+hs_err_pid*
+replay_pid*
+
+# OS
+Thumbs.db
+.DS_Store
